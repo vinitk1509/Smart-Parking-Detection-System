@@ -62,4 +62,4 @@ Shows number of free parking slots on screen.
 
 ## 👨‍💻 Author
 
-Harsh Dhoriyani
+Vinit Kumar Arora
